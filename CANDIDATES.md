@@ -1,15 +1,26 @@
 # Candidates — Two Hours Late, One Perfect Excuse
 
-Gate: one text to boss after waking 2 hours late, under 25 words, 1-180 chars. Closes 2026-12-20T00:05Z (Dec 20 08:05 CST).
+Brief: one text to the boss after waking two hours late,
+under 25 words and 180 characters at most.
 
-1. Sorry, overslept. On my way. (honest, forgettable) (50)
-2. My alarm filed for divorce at 6, my phone joined it, and I woke up two hours into the consequences. Online now. (111)
-3. Traffic was terrible. (was asleep, weak) (40)
-4. I dreamed I was already at work and my brain counted it as attendance. (70)
-5. My cat sat on my phone and legally it became hers. (50)
+Drafts considered, with a quick verdict on each:
 
-Winner: #2 — escalation chain, specific time, lands the two hours; keep the online-now close.
+- A plain apology for oversleeping: honest, but forgettable
+  the moment it is read.
+- The alarm filing for divorce at 6, the phone joining it,
+  and the sleeper waking two hours into the consequences,
+  closing with an "online now" sign-off.
+- Blaming terrible traffic while actually asleep: weak,
+  because it dodges the real story entirely.
+- Dreaming of already being at work and counting the dream
+  as attendance: a neat idea, softer landing.
+- A cat sitting on the phone until it legally became hers:
+  charming, but it never explains the full two hours.
 
-Revision: Kept divorce chain and accountability close; 23 words, under cap.
+Winner: the divorce chain. It escalates in three beats,
+names a specific hour, makes the two lost hours the
+punchline rather than a confession, and ends accountable.
 
-Final: Sorry - my alarm filed for divorce at 6, my phone joined it, and I woke up two hours into the consequences. Online now. (119 chars, cap 180)
+Revision pass: a leading "Sorry -" was added so the line
+opens like a real message, and the word count was checked
+against the cap before locking the text in `main.py`.
